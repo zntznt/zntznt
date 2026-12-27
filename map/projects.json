@@ -1,0 +1,20 @@
+{
+  "ignore": ["zntznt",".github","zntznt.github.io","log"],
+  "projects": [
+    {"name":"pointliner","seat":[16,13],"color":"#F6CF4B","terrain":"outline"},
+    {"name":"steelman","seat":[15,4],"color":"#C9D3DC","terrain":"columns"},
+    {"name":"termdecks","seat":[20,5],"color":"#8FD6A8","terrain":"cards"},
+    {"name":"timecards","seat":[10,8],"color":"#FFB3A7","terrain":"dials"},
+    {"name":"simulations","seat":[26,12],"color":"#6FC7D9","terrain":"pools"},
+    {"name":"hinterland","seat":[24,18],"color":"#B4CC5A","terrain":"peaks"},
+    {"name":"ghostwriter","seat":[26,5],"color":"#F2994B","terrain":"belts"},
+    {"name":"vaultcrawl","seat":[8,17],"color":"#B79BE0","terrain":"rooms"},
+    {"name":"iconizer","seat":[14,21],"color":"#F58FB4","terrain":"mosaic"},
+    {"name":"draftboard","seat":[18,21],"color":"#F4F1E8","terrain":"cutlines"},
+    {"name":"gameknight","seat":[4,14],"color":"#5DBB7B","terrain":"meeples"},
+    {"name":"laserstorm","repo":"laserstorm-force-builder","seat":[6,8],"color":"#E8705A","terrain":"units"},
+    {"name":"rally","seat":[2,8],"color":"#F3A683","terrain":"tents"},
+    {"name":"hive","seat":[9,22],"color":"#FFC23D","terrain":"comb"},
+    {"name":"daytrack","seat":[4,21],"color":"#7FA8F0","terrain":"sliders"}
+  ]
+}
