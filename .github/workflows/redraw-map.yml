@@ -1,0 +1,26 @@
+name: Redraw the map
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["map/*"]
+concurrency: redraw-map
+permissions:
+  contents: write
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: node map/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add -A map README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: redraw the map"
+          git push
